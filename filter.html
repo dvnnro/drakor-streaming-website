@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filter</title>
+
+    <!-- swiper file -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <!--custom css file-->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    
+<!-- header section start -->
+
+<header class="header">
+
+    <section class="flex">
+
+        <div class="logo">
+            <div id="menu-btn" class="fas fa-bars-staggered"></div>
+            <a href="home.html">KOREAN</a>
+        </div>
+
+        <div class="search-form">
+            <form action="" class="search-bar">
+                <input type="search" placeholder="search drama..."  id="searchBox" maxlength="100">
+                <label for="searchBox" class="fas fa-search"></label>
+            </form>
+        <a href="filter.html" class="fas fa-filter"></a>
+        </div>
+
+        <a href="login.html" class="btn"><i class="fas fa-user"></i>Login</a>
+
+        <div id="search-toggler" class="fas fa-search"></div>
+
+    </section>
+
+</header>
+
+<!-- header section ends -->
+
+<div class="side-bar">
+
+    <nav class="navbar">
+
+        <div id="close-btn"><i class="fas fa-angle-left"></i>
+        close menu</div>
+
+        <a href="home.html">home</a>
+        <a href="#">most popular</a>
+        <a href="#">movies</a>
+        <a href="#">subbed</a>
+        <a href="#">dubbed</a>
+        <a href="#">OVAs</a>
+        <a href="#">ONAs</a>
+        <a href="#">specials</a>
+        
+        <div class="title">genre</div>
+
+        <div class="row">
+            <a href="#">action</a>
+            <a href="#">adventure</a>
+            <a href="#">comedy</a>
+            <a href="#">crime</a>
+            <a href="#">comic</a>
+            <a href="#">drama</a>
+            <a href="#">family</a>
+            <a href="#">fantasy</a>
+            <a href="#">game</a>
+            <a href="#">horror</a>
+            <a href="#">isekai</a>
+            <a href="#">military</a>
+            <a href="#">musicaly</a>
+            <a href="#">mystery</a>
+        </div>
+
+    </nav>
+
+</div>
+
+<!-- filter section start  -->
+
+
+
+<section class="filter">
+    <h1 class="heading">filter</h1>
+
+    <form action="">
+
+    <div class="list-container">
+
+        <div class="list">
+            <span>type</span>
+            <input type="text" readonly value="all" class="output">
+            <div class="items">
+                <div class="item">all</div>
+                <div class="item">movie</div>
+                <div class="item">TV</div>
+                <div class="item">OVAs</div>
+                <div class="item">ONAs</div>
+                <div class="item">specials</div>
+                <div class="item">music</div>
+            </div>
+        </div>
+
+        <div class="list">
+            <span>status</span>
+            <input type="text" readonly value="all" class="output">
+            <div class="items">
+                <div class="item">all</div>
+                <div class="item">on going</div>
+                <div class="item">completed</div>
+                <div class="item">up coming</div>
+            </div>
+        </div>
+
+        <div class="list">
+            <span>sub</span>
+            <input type="text" readonly value="all" class="output">
+            <div class="items">
+                <div class="item">all</div>
+                <div class="item">SUB</div>
+                <div class="item">DUB</div>
+                <div class="item">RAW</div>
+            </div>
+        </div>
+
+        <div class="list">
+            <span>season</span>
+            <input type="text" readonly value="all" class="output">
+            <div class="items">
+                <div class="item">all</div>
+                <div class="item">spring</div>
+                <div class="item">summer</div>
+                <div class="item">fall</div>
+                <div class="item">winter</div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="genere">
+        <input type="checkbox" id="c1">
+        <label for="c1">action</label>
+        <input type="checkbox" id="c2">
+        <label for="c2">adventure</label>
+        <input type="checkbox" id="c3">
+        <label for="c3">comedy</label>
+        <input type="checkbox" id="c4">
+        <label for="c4">crime</label>
+        <input type="checkbox" id="c5">
+        <label for="c5">comic</label>
+        <input type="checkbox" id="c6">
+        <label for="c6">drama</label>
+        <input type="checkbox" id="c7">
+        <label for="c7">family</label>
+        <input type="checkbox" id="c8">
+        <label for="c8">fantasy</label>
+        <input type="checkbox" id="c9">
+        <label for="c9">game</label>
+        <input type="checkbox" id="c10">
+        <label for="c10">horror</label>
+        <input type="checkbox" id="c11">
+        <label for="c11">isekai</label>
+        <input type="checkbox" id="c12">
+        <label for="c12">military</label>
+        <input type="checkbox" id="c13">
+        <label for="c13">musicaly</label>
+        <input type="checkbox" id="c14">
+        <label for="c14">mystery</label>
+    </div>
+
+    <input type="submit" value="filter drama" class="btn">
+    
+    </form>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <!-- filter section end  -->
+
+
+
+<!-- trending section starts -->
+
+
+
+
+
+
+
+<section class="trending">
+    <h1 class="heading">most popular</h1>
+
+    <div class="trending-slider posts-container">
+
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide post">
+                <div class="image">
+                    <img src="img/image-1.jpeg" alt="">
+                    <p class="type">TV</p>
+                    <p class="caption">SUB</p>
+                </div>
+                <h3><a href="#">Vagabond</a></h3> 
+            </div>
+
+            <div class="swiper-slide post">
+                <div class="image">
+                    <img src="img/image-2.jpeg" alt="">
+                    <p class="type">TV</p>
+                    <p class="caption">SUB</p>
+                </div>
+                <h3><a href="#">Revenges of other</a></h3> 
+            </div>
+
+            <div class="swiper-slide post">
+                <div class="image">
+                    <img src="img/image-3.jpeg" alt="">
+                    <p class="type">TV</p>
+                    <p class="caption">SUB</p>
+                </div>
+                <h3><a href="#">Happines</a></h3> 
+            </div>
+
+            
+            <div class="swiper-slide post">
+                <div class="image">
+                    <img src="img/image-4.jpeg" alt="">
+                    <p class="type">TV</p>
+                    <p class="caption">SUB</p>
+                </div>
+                <h3><a href="#">Piramid Games</a></h3> 
+            </div>
+
+            <div class="swiper-slide post">
+                <div class="image">
+                    <img src="img/image-5.jpeg" alt="">
+                    <p class="type">TV</p>
+                    <p class="caption">SUB</p>
+                </div>
+                <h3><a href="#">The Uncanny Counter</a></h3> 
+            </div>
+
+            <div class="swiper-slide post">
+                <div class="image">
+                    <img src="img/image-6.jpeg" alt="">
+                    <p class="type">TV</p>
+                    <p class="caption">SUB</p>
+                </div>
+                <h3><a href="#">Taxi Driver</a></h3> 
+            </div>
+    </div>
+</div>
+
+</section>
+
+<!-- trending section ends  -->
+
+
+
+
+
+
+<!-- footer section start -->
+ <footer class="footer">
+    <section>
+
+        <div class="list">
+            <h3>A-Z list</h3>
+            <p>Searching order by alphabet name A to Z</p>
+            <div class="list-links">
+                <a href="#">0-9</a>
+                <a href="#">A</a>
+                <a href="#">B</a>
+                <a href="#">C</a>
+                <a href="#">D</a>
+                <a href="#">E</a>
+                <a href="#">F</a>
+                <a href="#">G</a>
+                <a href="#">H</a>
+                <a href="#">I</a>
+                <a href="#">J</a>
+                <a href="#">K</a>
+                <a href="#">L</a>
+                <a href="#">M</a>
+                <a href="#">N</a>
+                <a href="#">O</a>
+                <a href="#">P</a>
+                <a href="#">Q</a>
+                <a href="#">R</a>
+                <a href="#">S</a>
+                <a href="#">T</a>
+                <a href="#">U</a>
+                <a href="#">V</a>
+                <a href="#">W</a>
+                <a href="#">X</a>
+                <a href="#">Y</a>
+                <a href="#">Z</a>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="extra-links">
+                <a href="#">terms of use</a>
+                <a href="#">our policy</a>
+                <a href="#">feedback</a>
+                <a href="#">contact us</a>
+            </div>
+        <div class="share">
+            <a href="#" class="fab fa-youtube"></a>
+            <a href="#" class="fab fa-whatsapp"></a>
+            <a href="#" class="fab fa-linkedin"></a>
+            <a href="#" class="fab fa-instagram"></a>
+        </div>
+    </div>
+
+    <div class="credit">copyright &copy; 2025 by 
+    <span>DavinaN.O</span>| all rights reserved!|</div>
+
+    </section>
+ </footer>
+<!-- footer section ends -->
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- swiper js cdn link  -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!--custom js file link-->
+<script src="js/script.js"></script>
+</body>
+</html>
